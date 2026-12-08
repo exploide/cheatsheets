@@ -137,6 +137,7 @@ syntax: plaintext
  8443/tcp HTTPS (common alternative)
  8530/tcp WSUS
  8531/tcp WSUS Metadata
+ 8883/tcp MQTT (TLS)
  9100/tcp JetDirect/RAW
  9200/tcp Elasticsearch
  9300/tcp Elasticsearch (cluster nodes)
@@ -147,9 +148,11 @@ syntax: plaintext
 13724/tcp Veritas NetBackup network service
 16113/tcp Network Mobility Services Protocol
 17533/tcp BlackBerry server
+22350/tcp CodeMeter
 24007/tcp GlusterFS
 25565/tcp Minecraft
 27017/tcp MongoDB
+41100/tcp PLCnext
 47808/udp BACnet
 49000/tcp TR-064
 49443/tcp TR-064 (TLS)
